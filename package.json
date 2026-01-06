@@ -15,7 +15,7 @@
     "release:alpha": "standard-version --prerelease alpha"
   },
   "dependencies": {
-    "next": "15.2.2",
+    "next": "^15.5.9",
     "next-intl": "^4.0.2",
     "react": "^19.0.0",
     "react-dom": "^19.0.0"
