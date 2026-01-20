@@ -1,12 +1,13 @@
-import {useTranslations} from 'next-intl';
-import {Link} from '@/i18n/navigation';
- 
-export default function HomePage() {
-  const t = useTranslations('HomePage');
+import Link from 'next/link'
+
+const Homepage = () => {
   return (
-    <div>
-      <h1>{t('title')}</h1>
-      <Link href="/about">{t('about')}</Link>
+    <div className='flex flex-col gap-4 p-4'>
+      <div>Welcome to the User Manual Homepage</div>
+      <Link href="/knowledge-bank">Go to AI Chatbot</Link>
+      <Link href="/improver">Go to Improver</Link>
     </div>
-  );
+  )
 }
+
+export default Homepage
